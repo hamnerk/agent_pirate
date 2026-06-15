@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Ahoy! These project settings be the ship's charter for this console voyage. -->
+  <PropertyGroup>
+    <!-- Mark this project as an executable so it runs like a proper deck command. -->
+    <OutputType>Exe</OutputType>
+    <!-- Set the .NET target waters where this code be sailin'. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Auto-load common namespaces so the crew writes less boilerplate riggin'. -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Keep null mistakes from sendin' the ship into rocky runtime shoals. -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

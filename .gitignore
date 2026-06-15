@@ -1,0 +1,5 @@
+# Ahoy, crew! Keep compiled cargo out o' version control waters.
+bin/
+
+# Arrr, these build scraps be temporary deck clutter from local voyages.
+obj/
